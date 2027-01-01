@@ -3,7 +3,7 @@ import java.util.Locale;
 import java.util.Scanner;
 
 public class EntradaSaidaCasting {
-   public static void main(String[] args) {
+    public static void main(String[] args) {
         Scanner leitor = new Scanner(System.in);
         leitor.useLocale(Locale.of("pt", "PT"));;
 
