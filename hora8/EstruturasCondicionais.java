@@ -34,10 +34,7 @@ public class EstruturasCondicionais {
         String descricaoModalidade = switch (modalidade) {
             case 1 -> "Presencial em sala";
             case 2 -> "Online sincrono";
-            case 3 -> {
-                String info = "Hibrido (sala + sessoes remotas)";
-                yield info;
-            }
+            case 3 -> "Hibrido (sala + sessoes remotas)";
             default -> "Modalidade desconhecida";
         };
 
