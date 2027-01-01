@@ -2,10 +2,10 @@ package hora7;
 
 public class CondicoesLogicas {
         public static void main(String[] args) {
-        int idade = 24;
-        boolean temInscricaoAtiva = true;
+            int idade = 24;
+            boolean temInscricaoAtiva = true;
         boolean contaBloqueada = false;
-        double mediaAvaliacoes = 15.5;
+                double mediaAvaliacoes = 15.5;
         int faltas = 2;
         int limiteFaltas = 5;
 
